@@ -1,18 +1,17 @@
 branch-defaults:
   default:
     environment: null
-    group_suffix: null
 global:
-  application_name: study-sync
+  application_name: eb-aws-course-demo
   branch: null
   default_ec2_keyname: aws-eb
-  default_platform: Node.js 20 running on 64bit Amazon Linux 2023
-  default_region: ca-central-1
+  default_platform: Node.js 22 running on 64bit Amazon Linux 2023
+  default_region: eu-central-1
   include_git_submodules: true
   instance_profile: null
   platform_name: null
   platform_version: null
-  profile: null
+  profile: eb-cli
   repository: null
   sc: null
   workspace_type: Application
